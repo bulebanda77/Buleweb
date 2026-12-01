@@ -2,33 +2,82 @@
   "version": 1,
   "actualizado": "2026-12-01",
   "plantillaMaterial": [
-    { "tipo": "material", "nome": "guitarras", "estado": "confirmado", "nota": "", "detalle": "" },
-    { "tipo": "material", "nome": "baixo", "estado": "confirmado", "nota": "", "detalle": "" },
-    { "tipo": "material", "nome": "ampli de baixo", "estado": "por_confirmar", "nota": "", "detalle": "" },
-    { "tipo": "material", "nome": "ampli", "estado": "por_confirmar", "nota": "", "detalle": "" },
-    { "tipo": "material", "nome": "batería", "estado": "confirmado", "nota": "", "detalle": "" },
-    { "tipo": "aloxamento", "nome": "Aloxamento", "estado": "por_confirmar", "nota": "", "detalle": "" }
+    {
+      "tipo": "material",
+      "nome": "guitarras",
+      "estado": "confirmado",
+      "nota": "",
+      "detalle": ""
+    },
+    {
+      "tipo": "material",
+      "nome": "baixo",
+      "estado": "confirmado",
+      "nota": "",
+      "detalle": ""
+    },
+    {
+      "tipo": "material",
+      "nome": "ampli de baixo",
+      "estado": "por_confirmar",
+      "nota": "",
+      "detalle": ""
+    },
+    {
+      "tipo": "material",
+      "nome": "ampli",
+      "estado": "por_confirmar",
+      "nota": "",
+      "detalle": ""
+    },
+    {
+      "tipo": "material",
+      "nome": "batería",
+      "estado": "confirmado",
+      "nota": "",
+      "detalle": ""
+    },
+    {
+      "tipo": "aloxamento",
+      "nome": "Aloxamento",
+      "estado": "por_confirmar",
+      "nota": "",
+      "detalle": ""
+    }
   ],
   "eventos": [
     {
-      "id": "concerto-2026-12-20-mardi-gras",
-      "tipo": "concerto",
-      "titulo": "Concerto na Sala Mardi Gras",
-      "data": "2026-12-20",
-      "hora": "22:00",
-      "lugar": "Sala Mardi Gras",
-      "localidade": "A Coruña",
+      "id": "tarefa-2026-11-28-local",
+      "tipo": "tarefa",
+      "titulo": "Pechar a data coa sala Mardi Gras",
+      "data": "2026-11-28",
+      "hora": "",
+      "lugar": "",
+      "localidade": "",
       "maps": "",
-      "proba": { "hora": "19:30", "estado": "confirmada" },
-      "material": [
-        { "tipo": "material", "nome": "guitarras", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "baixo", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "ampli de baixo", "estado": "por_confirmar", "nota": "Depende do backline da sala", "detalle": "" },
-        { "tipo": "material", "nome": "ampli", "estado": "por_confirmar", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "batería", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "aloxamento", "nome": "Aloxamento", "estado": "non_precisa", "nota": "Volvemos a casa despois do bolo", "detalle": "" }
-      ],
-      "notas": "Entrada 8 € / 6 € anticipada. Proba de son ás 19:30.",
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
+      "material": [],
+      "notas": "",
+      "feita": true
+    },
+    {
+      "id": "tarefa-2026-12-03-cartel",
+      "tipo": "tarefa",
+      "titulo": "Confirmar o cartel do concerto do 20",
+      "data": "2026-12-03",
+      "hora": "",
+      "lugar": "",
+      "localidade": "",
+      "maps": "",
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
+      "material": [],
+      "notas": "",
       "feita": false
     },
     {
@@ -36,18 +85,34 @@
       "tipo": "ensaio",
       "titulo": "Ensaio xeral",
       "data": "2026-12-05",
-      "hora": "19:00",
+      "hora": "19:30",
       "lugar": "Local de ensaio",
       "localidade": "Santiago de Compostela",
       "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
-      "material": [
-        { "tipo": "material", "nome": "batería", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "ampli de baixo", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "guitarras", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "cables e regletas", "estado": "confirmado", "nota": "", "detalle": "" }
-      ],
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
+      "material": [],
       "notas": "Repasar o setlist enteiro do concerto do 20.",
+      "feita": false,
+      "relacionado": ""
+    },
+    {
+      "id": "tarefa-2026-12-10-rider",
+      "tipo": "tarefa",
+      "titulo": "Enviar o rider técnico á sala",
+      "data": "2026-12-10",
+      "hora": "",
+      "lugar": "",
+      "localidade": "",
+      "maps": "",
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
+      "material": [],
+      "notas": "",
       "feita": false
     },
     {
@@ -59,37 +124,12 @@
       "lugar": "Casa de Anxo",
       "localidade": "Santiago de Compostela",
       "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
       "material": [],
       "notas": "Pechar orzamento da maqueta e repartir tarefas do Nadal.",
-      "feita": false
-    },
-    {
-      "id": "tarefa-2026-12-03-cartel",
-      "tipo": "tarefa",
-      "titulo": "Confirmar o cartel do concerto do 20",
-      "data": "2026-12-03",
-      "hora": "",
-      "lugar": "",
-      "localidade": "",
-      "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
-      "material": [],
-      "notas": "",
-      "feita": false
-    },
-    {
-      "id": "tarefa-2026-12-10-rider",
-      "tipo": "tarefa",
-      "titulo": "Enviar o rider técnico á sala",
-      "data": "2026-12-10",
-      "hora": "",
-      "lugar": "",
-      "localidade": "",
-      "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
-      "material": [],
-      "notas": "",
       "feita": false
     },
     {
@@ -101,9 +141,72 @@
       "lugar": "",
       "localidade": "",
       "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
       "material": [],
       "notas": "",
+      "feita": false
+    },
+    {
+      "id": "concerto-2026-12-20-mardi-gras",
+      "tipo": "concerto",
+      "titulo": "Concerto na Sala Mardi Gras",
+      "data": "2026-12-20",
+      "hora": "22:00",
+      "lugar": "Sala Mardi Gras",
+      "localidade": "A Coruña",
+      "maps": "",
+      "proba": {
+        "hora": "19:30",
+        "estado": "confirmada"
+      },
+      "material": [
+        {
+          "tipo": "material",
+          "nome": "guitarras",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "baixo",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli de baixo",
+          "estado": "por_confirmar",
+          "nota": "Depende do backline da sala",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "batería",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "aloxamento",
+          "nome": "Aloxamento",
+          "estado": "non_precisa",
+          "nota": "Volvemos a casa despois do bolo",
+          "detalle": ""
+        }
+      ],
+      "notas": "Entrada 8 € / 6 € anticipada. Proba de son ás 19:30.",
       "feita": false
     },
     {
@@ -115,24 +218,13 @@
       "lugar": "",
       "localidade": "",
       "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
       "material": [],
       "notas": "",
       "feita": false
-    },
-    {
-      "id": "tarefa-2026-11-28-local",
-      "tipo": "tarefa",
-      "titulo": "Pechar a data coa sala Mardi Gras",
-      "data": "2026-11-28",
-      "hora": "",
-      "lugar": "",
-      "localidade": "",
-      "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
-      "material": [],
-      "notas": "",
-      "feita": true
     },
     {
       "id": "gravacion-2027-01-09-punteiro",
@@ -143,13 +235,46 @@
       "lugar": "Estudio Punteiro",
       "localidade": "Vigo",
       "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
       "material": [
-        { "tipo": "material", "nome": "batería", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "baixo", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "guitarras", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "pedais", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "cables e regletas", "estado": "confirmado", "nota": "", "detalle": "" }
+        {
+          "tipo": "material",
+          "nome": "batería",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "baixo",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "guitarras",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "pedais",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "cables e regletas",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        }
       ],
       "notas": "Dous días de gravación. Levar cordas e baquetas de reposto.",
       "feita": false
@@ -163,14 +288,53 @@
       "lugar": "Sala Karma",
       "localidade": "Pontevedra",
       "maps": "",
-      "proba": { "hora": "", "estado": "por_confirmar" },
+      "proba": {
+        "hora": "",
+        "estado": "por_confirmar"
+      },
       "material": [
-        { "tipo": "material", "nome": "guitarras", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "baixo", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "ampli de baixo", "estado": "por_confirmar", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "ampli", "estado": "por_confirmar", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "batería", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "aloxamento", "nome": "Aloxamento", "estado": "por_confirmar", "nota": "Mirar pensión preto da sala", "detalle": "" }
+        {
+          "tipo": "material",
+          "nome": "guitarras",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "baixo",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli de baixo",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "batería",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "aloxamento",
+          "nome": "Aloxamento",
+          "estado": "por_confirmar",
+          "nota": "Mirar pensión preto da sala",
+          "detalle": ""
+        }
       ],
       "notas": "Compartimos cartel con Fábrica de Conservas.",
       "feita": false
@@ -184,9 +348,18 @@
       "lugar": "CUAC FM",
       "localidade": "A Coruña",
       "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
       "material": [
-        { "tipo": "material", "nome": "guitarra acústica", "estado": "confirmado", "nota": "", "detalle": "" }
+        {
+          "tipo": "material",
+          "nome": "guitarra acústica",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        }
       ],
       "notas": "Levar un tema en acústico e falar da maqueta.",
       "feita": false
@@ -200,7 +373,10 @@
       "lugar": "Café Central",
       "localidade": "Santiago de Compostela",
       "maps": "",
-      "proba": { "hora": "", "estado": "sen_proba" },
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
       "material": [],
       "notas": "Preparar tres fotos en alta e a bio curta.",
       "feita": false
@@ -214,14 +390,53 @@
       "lugar": "Auditorio Municipal",
       "localidade": "Vilagarcía de Arousa",
       "maps": "",
-      "proba": { "hora": "17:30", "estado": "confirmada" },
+      "proba": {
+        "hora": "17:30",
+        "estado": "confirmada"
+      },
       "material": [
-        { "tipo": "material", "nome": "guitarras", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "baixo", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "ampli de baixo", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "ampli", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "material", "nome": "batería", "estado": "confirmado", "nota": "", "detalle": "" },
-        { "tipo": "aloxamento", "nome": "Aloxamento", "estado": "confirmado", "nota": "2 habitacións", "detalle": "Pensión A Marina" }
+        {
+          "tipo": "material",
+          "nome": "guitarras",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "baixo",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli de baixo",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "batería",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "aloxamento",
+          "nome": "Aloxamento",
+          "estado": "confirmado",
+          "nota": "2 habitacións",
+          "detalle": "Pensión A Marina"
+        }
       ],
       "notas": "Festival de inverno. Sonorización da casa.",
       "feita": false
