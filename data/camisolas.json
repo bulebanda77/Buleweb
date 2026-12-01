@@ -1,12 +1,18 @@
 {
-  "actualizado": "2026-12-01T05:30:00.000Z",
+  "actualizado": "2026-12-01T17:00:21.555Z",
   "desenos": [
     {
       "id": "proba-negra",
       "tipo": "camisola",
       "nome": "Deseño proba — negra",
       "nota": "Exemplo de proba. Podes cambiar a foto desde o editor.",
-      "tallas": { "S": 2, "M": 4, "L": 3, "XL": 1, "XXL": 0 },
+      "tallas": {
+        "S": 2,
+        "M": 4,
+        "L": 3,
+        "XL": 1,
+        "XXL": 0
+      },
       "cantidade": 0,
       "foto": "assets/img/camisolas/proba-negra.svg"
     },
@@ -15,7 +21,13 @@
       "tipo": "camisola",
       "nome": "Deseño proba — branca",
       "nota": "Exemplo de proba con foto provisional.",
-      "tallas": { "S": 1, "M": 3, "L": 2, "XL": 0, "XXL": 0 },
+      "tallas": {
+        "S": 1,
+        "M": 3,
+        "L": 2,
+        "XL": 0,
+        "XXL": 0
+      },
       "cantidade": 0,
       "foto": "assets/img/camisolas/proba-branca.svg"
     },
