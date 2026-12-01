@@ -42,6 +42,7 @@ Debe devolver `{ ok: true }`. Cun contrasinal incorrecto devolve `401`.
 ## Que fai
 
 - `POST /comprobar`: valida o contrasinal.
+- `POST /diagnostico`: comproba que o token pode ver o repositorio e se ten permiso de push.
 - `POST /eventos`: crear, editar, borrar ou substituír eventos en `data/eventos.json`.
 - `POST /camisolas`: garda o stock público en `data/camisolas.json`, actualiza a data
   e, se veñen fotos novas, gárdaas en `assets/img/camisolas/`.

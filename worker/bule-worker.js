@@ -135,6 +135,7 @@ function cabecerasGitHub(env, conCorpo = false) {
     Authorization: `Bearer ${env.GITHUB_TOKEN}`,
     Accept: 'application/vnd.github+json',
     'X-GitHub-Api-Version': '2022-11-28',
+    'User-Agent': 'BULE-Axenda',
     ...(conCorpo ? { 'Content-Type': 'application/json' } : {})
   };
 }
@@ -155,6 +156,14 @@ function descodificar(base64) {
   return new TextDecoder().decode(bytes);
 }
 
+async function detalleResposta(resposta) {
+  try {
+    return (await resposta.text()).slice(0, 400);
+  } catch {
+    return '';
+  }
+}
+
 async function lerFicheiro(env, ruta) {
   const rama = encodeURIComponent(env.RAMA || 'main');
   const resposta = await fetch(
@@ -162,7 +171,10 @@ async function lerFicheiro(env, ruta) {
     { headers: cabecerasGitHub(env) }
   );
   if (resposta.status === 404) return null;
-  if (!resposta.ok) throw new ErroHTTP(`GitHub respondeu ${resposta.status}.`, 502);
+  if (!resposta.ok) {
+    const detalle = await detalleResposta(resposta);
+    throw new ErroHTTP(`GitHub respondeu ${resposta.status}. ${detalle}`.trim(), 502);
+  }
   const datos = await resposta.json();
   return { texto: descodificar(datos.content), sha: datos.sha };
 }
@@ -184,7 +196,10 @@ async function escribirFicheiro(env, ruta, contido, mensaxe, sha) {
   if (resposta.status === 409 || resposta.status === 422) {
     throw new ErroHTTP('Alguén editou ao mesmo tempo. Téntao de novo.', 409);
   }
-  if (!resposta.ok) throw new ErroHTTP(`GitHub respondeu ${resposta.status}.`, 502);
+  if (!resposta.ok) {
+    const detalle = await detalleResposta(resposta);
+    throw new ErroHTTP(`GitHub respondeu ${resposta.status}. ${detalle}`.trim(), 502);
+  }
   return resposta.json();
 }
 
@@ -319,7 +334,10 @@ async function gardarImaxe(env, id, dataUrl) {
       branch: env.RAMA || 'main'
     })
   });
-  if (!resposta.ok) throw new ErroHTTP(`Non se puido gardar a foto (${resposta.status}).`, 502);
+  if (!resposta.ok) {
+    const detalle = await detalleResposta(resposta);
+    throw new ErroHTTP(`Non se puido gardar a foto (${resposta.status}). ${detalle}`.trim(), 502);
+  }
   return ruta;
 }
 
@@ -377,6 +395,27 @@ async function xestionarCamisolas(corpo, env, cabeceras) {
   return responder({ ok: true, camisolas }, 200, cabeceras);
 }
 
+async function diagnostico(env) {
+  const resposta = await fetch(`https://api.github.com/repos/${env.REPO}`, {
+    headers: cabecerasGitHub(env)
+  });
+  const detalle = await resposta.text();
+  let permisos = null;
+  try {
+    permisos = JSON.parse(detalle).permissions || null;
+  } catch {
+    permisos = null;
+  }
+  return {
+    tokenDefinido: Boolean(env.GITHUB_TOKEN),
+    repo: env.REPO,
+    rama: env.RAMA,
+    status: resposta.status,
+    permisos,
+    detalle: detalle.slice(0, 1200)
+  };
+}
+
 /* ---------- Entrada ---------- */
 
 export default {
@@ -404,6 +443,7 @@ export default {
 
     try {
       if (pathname === '/comprobar') return responder({ ok: true }, 200, cabeceras);
+      if (pathname === '/diagnostico') return responder(await diagnostico(env), 200, cabeceras);
       if (pathname === '/eventos') return await xestionarEventos(corpo, env, cabeceras);
       if (pathname === '/camisolas') return await xestionarCamisolas(corpo, env, cabeceras);
       return responder({ erro: 'Ruta descoñecida.' }, 404, cabeceras);
