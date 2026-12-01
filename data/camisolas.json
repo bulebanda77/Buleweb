@@ -1,0 +1,41 @@
+{
+  "actualizado": "2026-12-01T05:30:00.000Z",
+  "desenos": [
+    {
+      "id": "proba-negra",
+      "tipo": "camisola",
+      "nome": "Deseño proba — negra",
+      "nota": "Exemplo de proba. Podes cambiar a foto desde o editor.",
+      "tallas": { "S": 2, "M": 4, "L": 3, "XL": 1, "XXL": 0 },
+      "cantidade": 0,
+      "foto": "assets/img/camisolas/proba-negra.svg"
+    },
+    {
+      "id": "proba-branca",
+      "tipo": "camisola",
+      "nome": "Deseño proba — branca",
+      "nota": "Exemplo de proba con foto provisional.",
+      "tallas": { "S": 1, "M": 3, "L": 2, "XL": 0, "XXL": 0 },
+      "cantidade": 0,
+      "foto": "assets/img/camisolas/proba-branca.svg"
+    },
+    {
+      "id": "proba-vinilo",
+      "tipo": "vinilo",
+      "nome": "Maqueta en vinilo",
+      "nota": "Exemplo de produto sen tallas.",
+      "tallas": {},
+      "cantidade": 12,
+      "foto": "assets/img/camisolas/proba-vinilo.svg"
+    },
+    {
+      "id": "proba-tote",
+      "tipo": "tote",
+      "nome": "Tote bag de exemplo",
+      "nota": "Exemplo de produto sen tallas.",
+      "tallas": {},
+      "cantidade": 8,
+      "foto": "assets/img/camisolas/proba-tote.svg"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Tote bag de exemplo">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6e2d8"/>
+      <stop offset="1" stop-color="#c8c2b4"/>
+    </linearGradient>
+    <linearGradient id="lona" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf8f0"/>
+      <stop offset="1" stop-color="#e8e2d4"/>
+    </linearGradient>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#fondo)"/>
+  <ellipse cx="400" cy="705" rx="230" ry="28" fill="#000" opacity="0.16"/>
+  <g filter="url(#sombra)">
+    <path d="M250 290h300l24 370c-115 24-233 24-348 0z" fill="url(#lona)" stroke="#d4cdbc" stroke-width="4"/>
+    <path d="M310 300c0-95 40-145 90-145s90 50 90 145" fill="none" stroke="#d4cdbc" stroke-width="18" stroke-linecap="round"/>
+    <path d="M270 380c85 18 175 18 260 0M264 470c95 20 177 20 272 0" fill="none" stroke="#ded7c7" stroke-width="3" opacity="0.8"/>
+  </g>
+  <circle cx="400" cy="455" r="58" fill="none" stroke="#ff5b3a" stroke-width="12"/>
+  <text x="400" y="552" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="700" letter-spacing="12" fill="#ff5b3a">BULE</text>
+</svg>

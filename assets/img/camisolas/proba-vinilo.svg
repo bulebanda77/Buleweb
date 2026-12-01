@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Vinilo de exemplo">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e2e34"/>
+      <stop offset="1" stop-color="#121214"/>
+    </linearGradient>
+    <radialGradient id="disco" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#3a3a40"/>
+      <stop offset="0.6" stop-color="#1a1a1d"/>
+      <stop offset="1" stop-color="#0b0b0d"/>
+    </radialGradient>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#fondo)"/>
+  <ellipse cx="400" cy="700" rx="250" ry="30" fill="#000" opacity="0.4"/>
+  <g filter="url(#sombra)">
+    <rect x="150" y="180" width="500" height="470" rx="8" fill="#f3efe6" transform="rotate(-3 400 400)"/>
+    <rect x="150" y="180" width="500" height="470" rx="8" fill="none" stroke="#d8d2c4" stroke-width="4" transform="rotate(-3 400 400)"/>
+    <circle cx="400" cy="405" r="190" fill="url(#disco)" stroke="#2b2b30" stroke-width="4"/>
+    <circle cx="400" cy="405" r="150" fill="none" stroke="#4a4a52" stroke-width="1.5" opacity="0.55"/>
+    <circle cx="400" cy="405" r="120" fill="none" stroke="#4a4a52" stroke-width="1.5" opacity="0.55"/>
+    <circle cx="400" cy="405" r="90" fill="none" stroke="#4a4a52" stroke-width="1.5" opacity="0.55"/>
+    <circle cx="400" cy="405" r="58" fill="#ff5b3a"/>
+    <circle cx="400" cy="405" r="6" fill="#131315"/>
+    <text x="400" y="386" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#1a0b07">BULE</text>
+    <text x="400" y="410" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" letter-spacing="2" fill="#1a0b07">MAQUETA</text>
+  </g>
+</svg>

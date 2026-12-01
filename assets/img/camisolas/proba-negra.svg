@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Camisola negra de exemplo con logo laranxa">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#303036"/>
+      <stop offset="1" stop-color="#141416"/>
+    </linearGradient>
+    <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2b30"/>
+      <stop offset="1" stop-color="#0d0d0f"/>
+    </linearGradient>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#fondo)"/>
+  <ellipse cx="400" cy="700" rx="235" ry="30" fill="#000" opacity="0.4"/>
+  <g filter="url(#sombra)">
+    <path d="M250 150 330 112c30 34 110 34 140 0l80 38 110 112-82 72-45-45v398c-78 22-170 22-246 0V277l-45 45-82-72z"
+      fill="url(#tea)" stroke="#3b3b42" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M330 112c30 34 110 34 140 0" fill="none" stroke="#4a4a52" stroke-width="10" stroke-linecap="round"/>
+    <path d="M277 292c8 118 8 250 0 386M523 292c-8 118-8 250 0 386" fill="none" stroke="#000" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M340 470c35 18 85 18 120 0M330 560c45 22 95 22 140 0M345 635c35 15 75 15 110 0"
+      fill="none" stroke="#3a3a40" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <circle cx="400" cy="352" r="54" fill="none" stroke="#ff5b3a" stroke-width="12"/>
+  <text x="400" y="447" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif"
+    font-size="34" font-weight="700" letter-spacing="12" fill="#ff5b3a">BULE</text>
+</svg>

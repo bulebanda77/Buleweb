@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="gl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BULE — Editar</title>
+  <meta name="theme-color" content="#0a0b0e">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/img/icona.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="index.html">
+      <span class="marca-punto" aria-hidden="true"></span>
+      <span class="marca-texto">BULE</span>
+    </a>
+    <a class="topo-link" href="index.html">Ver a web</a>
+  </header>
+
+  <main class="admin">
+    <div class="admin-cabeza">
+      <h1>Panel de edición</h1>
+      <p>Os cambios gárdanse no repositorio a través do servidor do grupo. A web pública pode tardar un minuto en amosalos.</p>
+    </div>
+
+    <section class="tarxeta">
+      <h2>Contrasinal do grupo</h2>
+      <p class="sub">Ao gardar calquera cambio pedirase o contrasinal compartido. Non se garda no navegador.</p>
+    </section>
+
+    <section class="tarxeta">
+      <div class="tarxeta-cabeza">
+        <div>
+          <h2>Eventos e pendentes</h2>
+          <p id="conta-eventos"></p>
+        </div>
+        <button class="boton boton-principal boton-pequeno" type="button" id="btn-novo">+ Novo</button>
+      </div>
+      <div id="lista-eventos-admin" class="lista-admin"></div>
+      <p id="estado-eventos" class="estado-mini"></p>
+
+      <form id="form-evento" class="grella-campos" hidden>
+        <label>Tipo
+          <select id="f-tipo" name="tipo">
+            <option value="concerto">Concerto</option>
+            <option value="gravacion">Gravación</option>
+            <option value="ensaio">Ensaio</option>
+            <option value="xunta">Xunta</option>
+            <option value="entrevista">Entrevista</option>
+            <option value="radio">Radio</option>
+            <option value="fotografia">Sesión fotográfica</option>
+            <option value="videoclipe">Videoclipe</option>
+            <option value="tarefa">Tarefa pendente</option>
+          </select>
+        </label>
+        <label>Título
+          <input id="f-titulo" name="titulo" required placeholder="Concerto na Sala X">
+        </label>
+        <label>Data
+          <input id="f-data" name="data" type="date" required>
+        </label>
+        <label>Hora
+          <input id="f-hora" name="hora" type="time">
+        </label>
+        <div class="ancho bloque-proba" data-solo-concerto>
+          <div class="grupo-cabeza">
+            <span>Proba de son</span>
+            <small>Se aínda non se sabe, déixaa en «Por confirmar».</small>
+          </div>
+          <div class="grella-proba">
+            <label>Hora
+              <input id="f-proba-hora" name="proba-hora" type="time">
+            </label>
+            <label>Estado
+              <select id="f-proba-estado" name="proba-estado">
+                <option value="por_confirmar">Por confirmar</option>
+                <option value="confirmada">Confirmada</option>
+                <option value="sen_proba">Sen proba</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <label data-solo-actividade>Lugar
+          <input id="f-lugar" name="lugar" placeholder="Sala, estudio, casa…">
+        </label>
+        <label data-solo-actividade>Localidade
+          <input id="f-localidade" name="localidade" placeholder="A Coruña">
+        </label>
+        <label class="ancho" data-solo-actividade>Ligazón a Maps (opcional)
+          <input id="f-maps" name="maps" placeholder="https://maps.google.com/…">
+        </label>
+        <div class="ancho bloque-material" data-solo-concerto>
+          <div class="grupo-cabeza">
+            <span>Material e loxística</span>
+            <small>Marca «Por confirmar» no que aínda non estea pechado.</small>
+          </div>
+          <div id="editor-material" class="editor-material"></div>
+          <div class="accions-material">
+            <button type="button" class="mini-boton" id="btn-engadir-material">+ Aspecto</button>
+            <button type="button" class="mini-boton" id="btn-engadir-aloxamento">+ Aloxamento</button>
+            <button type="button" class="mini-boton" id="btn-material-habitual">Usar lista habitual</button>
+            <button type="button" class="mini-boton" id="btn-confirmar-todo">Marcar todo confirmado</button>
+          </div>
+        </div>
+        <div class="ancho bloque-tarefas" data-solo-actividade>
+          <div class="grupo-cabeza">
+            <span>Tarefas pendentes</span>
+            <small>Apuntan o que queda por facer deste evento. Veranse na pestana Pendentes.</small>
+          </div>
+          <div id="editor-tarefas" class="editor-tarefas"></div>
+          <div class="accions-material">
+            <button type="button" class="mini-boton" id="btn-engadir-tarefa">+ Tarefa</button>
+          </div>
+        </div>
+        <label class="ancho">Notas
+          <textarea id="f-notas" name="notas" placeholder="Proba de son, prezo, quen leva que…"></textarea>
+        </label>
+        <label class="campo-feita ancho">
+          <input id="f-feita" name="feita" type="checkbox">
+          <span>Pendente feita</span>
+        </label>
+        <div class="accions">
+          <button class="boton boton-principal" type="submit">Gardar evento</button>
+          <button class="boton boton-fantasma" type="button" id="btn-cancelar">Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="tarxeta">
+      <h2>Copias de seguridade</h2>
+      <p class="sub">Descarga os datos en claro para gardalos fóra de GitHub.</p>
+      <div class="accions">
+        <button class="boton boton-fantasma" type="button" id="btn-exportar-eventos">Descargar eventos.json</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/admin.js"></script>
+</body>
+</html>

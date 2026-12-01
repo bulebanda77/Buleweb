@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="gl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BULE — Axenda</title>
+  <meta name="description" content="Concertos, gravacións, ensaios e cousas pendentes de BULE.">
+  <meta name="theme-color" content="#0a0b0e">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/img/icona.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/css/estilo.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BULE — Axenda">
+  <meta property="og:description" content="Concertos, gravacións, ensaios e cousas pendentes de BULE.">
+  <meta property="og:locale" content="gl_ES">
+</head>
+<body>
+  <a class="saltar" href="#app">Saltar ao contido</a>
+
+  <header class="topo">
+    <a class="marca" href="#/inicio">
+      <span class="marca-punto" aria-hidden="true"></span>
+      <span class="marca-texto">BULE</span>
+    </a>
+    <span class="topo-nota" id="topo-nota">axenda do grupo</span>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="pe">
+    <p>BULE · axenda do grupo</p>
+    <a href="admin.html">Editar</a>
+  </footer>
+
+  <nav class="nav" aria-label="Seccións">
+    <a href="#/inicio" data-vista="inicio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 10.6 12 4l8 6.6V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/>
+      </svg>
+      <span>Inicio</span>
+    </a>
+    <a href="#/calendario" data-vista="calendario">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/>
+        <path d="M3.5 9.5h17M8 3.5v3M16 3.5v3"/>
+      </svg>
+      <span>Calendario</span>
+    </a>
+    <a href="#/pendentes" data-vista="pendentes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 11.5a8 8 0 1 1-4.2-7"/>
+        <path d="m8.5 11.8 2.6 2.6 8-8.4"/>
+      </svg>
+      <span>Pendentes</span>
+    </a>
+    <a href="#/engadir" data-vista="engadir">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="8.5"/>
+        <path d="M12 8.2v7.6M8.2 12h7.6"/>
+      </svg>
+      <span>Engadir</span>
+    </a>
+    <a href="#/camisolas" data-vista="camisolas">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M8.5 4 4 6.8l1.8 3.4L8 9.4V20h8V9.4l2.2.8L20 6.8 15.5 4l-1.7 1.7h-3.6z"/>
+      </svg>
+      <span>Mercadoría</span>
+    </a>
+  </nav>
+
+  <div class="folla-fondo" id="folla-fondo" hidden></div>
+  <div class="folla" id="folla" role="dialog" aria-modal="true" aria-label="Detalle" tabindex="-1" hidden></div>
+  <div class="aviso" id="aviso" role="status" hidden></div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
