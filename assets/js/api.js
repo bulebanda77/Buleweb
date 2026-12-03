@@ -23,7 +23,7 @@ function montarDialogo({ titulo, texto, boton, erro }) {
       ${texto ? `<p class="clave-texto">${escapar(texto)}</p>` : ''}
       <label class="campo">
         <span>Contrasinal</span>
-        <input type="password" name="clave" autocomplete="off" required>
+        <input type="password" name="clave" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false" required>
       </label>
       <p class="clave-erro" ${erro ? '' : 'hidden'}>${escapar(erro)}</p>
       <div class="clave-accions">
@@ -46,8 +46,11 @@ export function pedirContrasinal(opcions = {}) {
     const fondo = montarDialogo(config);
     const form = fondo.querySelector('form');
     const entrada = form.querySelector('input[name="clave"]');
+    let resolta = false;
 
     const pechar = (valor) => {
+      if (resolta) return;
+      resolta = true;
       document.removeEventListener('keydown', tecla);
       fondo.remove();
       resolver(valor);
@@ -78,27 +81,39 @@ export function pedirContrasinal(opcions = {}) {
   });
 }
 
+let accionEnCurso = false;
+
 /**
  * Pide o contrasinal, executa a acción e repíteo só se o servidor di 401.
  * Devolve null se o usuario cancela.
+ *
+ * Mentres hai unha acción pedindo o contrasinal, calquera outra chamada
+ * ignórase. Así un dobre toque non abre dous diálogos nin garda dúas veces.
  */
 export async function conContrasinal(executar, opcions = {}) {
   if (!URL_API) {
     throw new Error('Falta configurar a URL do Worker en assets/js/config.js.');
   }
-  let erro = '';
-  for (;;) {
-    const clave = await pedirContrasinal({ ...opcions, erro });
-    if (clave === null) return null;
-    try {
-      return await executar(clave);
-    } catch (fallo) {
-      if (fallo && fallo.status === 401) {
-        erro = 'Contrasinal incorrecta. Proba outra vez.';
-        continue;
+  if (accionEnCurso) return null;
+
+  accionEnCurso = true;
+  try {
+    let erro = '';
+    for (;;) {
+      const clave = await pedirContrasinal({ ...opcions, erro });
+      if (clave === null) return null;
+      try {
+        return await executar(clave);
+      } catch (fallo) {
+        if (fallo && fallo.status === 401) {
+          erro = 'Contrasinal incorrecta. Proba outra vez.';
+          continue;
+        }
+        throw fallo;
       }
-      throw fallo;
     }
+  } finally {
+    accionEnCurso = false;
   }
 }
 

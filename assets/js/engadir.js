@@ -3,6 +3,8 @@
 import * as D from './datos.js';
 import { conContrasinal, crearEvento, editarEvento } from './api.js';
 
+let enviando = false;
+
 const OPCIONS_ESTADO = [
   { valor: 'confirmado', etiqueta: 'Confirmado' },
   { valor: 'por_confirmar', etiqueta: 'Por confirmar' },
@@ -185,6 +187,7 @@ function actualizarTipo(contedor) {
 }
 
 async function enviar(contedor, evento, opcions) {
+  if (enviando) return;
   const form = contedor.querySelector('#form-engadir');
   const tipo = form.querySelector('#e-tipo').value;
   const titulo = form.querySelector('#e-titulo').value.trim();
@@ -222,6 +225,8 @@ async function enviar(contedor, evento, opcions) {
   const tarefas = tipo === 'tarefa' ? [] : lerTarefas(contedor);
 
   estado.textContent = '';
+  enviando = true;
+  boton.disabled = true;
 
   try {
     const resultado = await conContrasinal(
@@ -232,13 +237,17 @@ async function enviar(contedor, evento, opcions) {
         boton: editando ? 'Gardar' : 'Engadir'
       }
     );
-    if (!resultado) return;
-    boton.disabled = true;
+    if (!resultado) {
+      boton.disabled = false;
+      return;
+    }
     opcions.aoGardar(novo, editando, resultado.datos);
   } catch (erro) {
     estado.textContent = `Non se puido gardar: ${erro.message}`;
     estado.classList.add('erro');
     boton.disabled = false;
+  } finally {
+    enviando = false;
   }
 }
 
@@ -285,7 +294,10 @@ function conectarFormulario(contedor, evento, opcions) {
     }
   });
 
-  form.addEventListener('submit', (eventoSubmit) => enviar(contedor, evento, opcions));
+  form.addEventListener('submit', (eventoSubmit) => {
+    eventoSubmit.preventDefault();
+    enviar(contedor, evento, opcions);
+  });
 }
 
 /* ---------- Entrada ---------- */

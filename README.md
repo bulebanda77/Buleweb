@@ -51,6 +51,18 @@ O token de GitHub debe ser fine-grained, só para `BuleWeb`, con
 - Non hai cifrado. Só se gardan produto, nota, tallas ou cantidade e foto, sen datos
   persoais.
 
+## Copias de seguridade
+
+No panel de edición, a sección **Copias de seguridade** permite:
+
+- **Copia completa (HTML)**: descarga unha páxina autónoma que se pode abrir no
+  móbil ou imprimir como PDF. Inclúe os próximos eventos, as cousas que pasaron,
+  as tarefas, o material e a mercadoría coas fotos.
+- **Descargar eventos.json** e **Descargar camisolas.json**: copias técnicas en
+  JSON para gardar ou restaurar os datos.
+
+A copia HTML tamén leva dentro os datos en JSON e un botón para descargalos.
+
 ## Probar en local
 
 O sitio usa módulos ES e `fetch`, así que hai que servilo por HTTP (non abrir o

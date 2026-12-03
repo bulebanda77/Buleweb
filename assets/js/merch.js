@@ -8,7 +8,7 @@ let claveEdicion = null;
 let editando = false;
 let mensaxe = '';
 
-const TIPOS_MERCH = {
+export const TIPOS_MERCH = {
   camisola: 'Camisola',
   vinilo: 'Vinilo',
   tote: 'Tote bag',
@@ -38,7 +38,7 @@ function normalizarProduto(produto = {}) {
 
 /* ---------- Totais ---------- */
 
-function totalDeseño(deseno) {
+export function totalDeseño(deseno) {
   if (deseno.tipo !== 'camisola') return Number(deseno.cantidade) || 0;
   const tallas = deseno.tallas || {};
   return D.TALLAS.reduce((suma, talla) => suma + (Number(tallas[talla]) || 0), 0);
@@ -52,7 +52,7 @@ export function totalTalla(desenos, talla) {
 
 /* ---------- Carga ---------- */
 
-async function cargar() {
+export async function cargarCamisolas() {
   const resposta = await fetch(`data/camisolas.json?v=${Date.now()}`, { cache: 'no-store' });
   if (resposta.status === 404) return { actualizado: '', desenos: [] };
   if (!resposta.ok) throw new Error(`Non se puido cargar a mercadoría (${resposta.status}).`);
@@ -421,7 +421,7 @@ export async function renderCamisolas(contedor) {
   if (!datos) {
     contedor.innerHTML = '<div class="vista"><p class="baleiro">Cargando mercadoría…</p></div>';
     try {
-      datos = await cargar();
+      datos = await cargarCamisolas();
     } catch (erro) {
       contedor.innerHTML = `
         <div class="vista">
