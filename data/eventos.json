@@ -80,23 +80,6 @@
       "notas": "Repasar o setlist enteiro do concerto do 20.",
       "feita": false,
       "relacionado": ""
-    },
-    {
-      "id": "tarefa-2027-01-05-tomas",
-      "tipo": "tarefa",
-      "titulo": "Escoller as tomas boas da maqueta",
-      "data": "2027-01-05",
-      "hora": "",
-      "lugar": "",
-      "localidade": "",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "sen_proba"
-      },
-      "material": [],
-      "notas": "",
-      "feita": false
     }
   ]
 }
