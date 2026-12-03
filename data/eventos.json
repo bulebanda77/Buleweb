@@ -148,66 +148,6 @@
       "material": [],
       "notas": "",
       "feita": false
-    },
-    {
-      "id": "concerto-2027-02-14-vilagarcia",
-      "tipo": "concerto",
-      "titulo": "Concerto no Auditorio de Vilagarcía",
-      "data": "2027-02-14",
-      "hora": "20:30",
-      "lugar": "Auditorio Municipal",
-      "localidade": "Vilagarcía de Arousa",
-      "maps": "",
-      "proba": {
-        "hora": "17:30",
-        "estado": "confirmada"
-      },
-      "material": [
-        {
-          "tipo": "material",
-          "nome": "guitarras",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "baixo",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "ampli de baixo",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "ampli",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "batería",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "aloxamento",
-          "nome": "Aloxamento",
-          "estado": "confirmado",
-          "nota": "2 habitacións",
-          "detalle": "Pensión A Marina"
-        }
-      ],
-      "notas": "Festival de inverno. Sonorización da casa.",
-      "feita": false
     }
   ]
 }
