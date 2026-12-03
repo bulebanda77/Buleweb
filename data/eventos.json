@@ -82,23 +82,6 @@
       "relacionado": ""
     },
     {
-      "id": "tarefa-2026-12-18-adianto",
-      "tipo": "tarefa",
-      "titulo": "Cobrar o adianto do bolo",
-      "data": "2026-12-18",
-      "hora": "",
-      "lugar": "",
-      "localidade": "",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "sen_proba"
-      },
-      "material": [],
-      "notas": "",
-      "feita": false
-    },
-    {
       "id": "tarefa-2027-01-05-tomas",
       "tipo": "tarefa",
       "titulo": "Escoller as tomas boas da maqueta",
