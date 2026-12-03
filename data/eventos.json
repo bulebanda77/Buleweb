@@ -47,23 +47,6 @@
   ],
   "eventos": [
     {
-      "id": "tarefa-2026-11-28-local",
-      "tipo": "tarefa",
-      "titulo": "Pechar a data coa sala Mardi Gras",
-      "data": "2026-11-28",
-      "hora": "",
-      "lugar": "",
-      "localidade": "",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "sen_proba"
-      },
-      "material": [],
-      "notas": "",
-      "feita": true
-    },
-    {
       "id": "ensaio-2026-12-05",
       "tipo": "ensaio",
       "titulo": "Ensaio xeral",
