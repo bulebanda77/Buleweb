@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-03",
   "plantillaMaterial": [
     {
       "tipo": "material",
@@ -113,23 +113,6 @@
       },
       "material": [],
       "notas": "",
-      "feita": false
-    },
-    {
-      "id": "xunta-2026-12-11",
-      "tipo": "xunta",
-      "titulo": "Xunta de organización",
-      "data": "2026-12-11",
-      "hora": "20:30",
-      "lugar": "Casa de Anxo",
-      "localidade": "Santiago de Compostela",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "sen_proba"
-      },
-      "material": [],
-      "notas": "Pechar orzamento da maqueta e repartir tarefas do Nadal.",
       "feita": false
     },
     {
