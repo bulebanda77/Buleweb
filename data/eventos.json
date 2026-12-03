@@ -150,31 +150,6 @@
       "feita": false
     },
     {
-      "id": "radio-2027-01-24-cuac",
-      "tipo": "radio",
-      "titulo": "Entrevista en CUAC FM",
-      "data": "2027-01-24",
-      "hora": "18:00",
-      "lugar": "CUAC FM",
-      "localidade": "A Coruña",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "sen_proba"
-      },
-      "material": [
-        {
-          "tipo": "material",
-          "nome": "guitarra acústica",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        }
-      ],
-      "notas": "Levar un tema en acústico e falar da maqueta.",
-      "feita": false
-    },
-    {
       "id": "entrevista-2027-02-06",
       "tipo": "entrevista",
       "titulo": "Reportaxe para a revista A Movida",
