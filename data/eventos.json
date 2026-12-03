@@ -45,24 +45,5 @@
       "detalle": ""
     }
   ],
-  "eventos": [
-    {
-      "id": "ensaio-2026-12-05",
-      "tipo": "ensaio",
-      "titulo": "Ensaio xeral",
-      "data": "2026-12-05",
-      "hora": "19:30",
-      "lugar": "Local de ensaio",
-      "localidade": "Santiago de Compostela",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "sen_proba"
-      },
-      "material": [],
-      "notas": "Repasar o setlist enteiro do concerto do 20.",
-      "feita": false,
-      "relacionado": ""
-    }
-  ]
+  "eventos": []
 }
