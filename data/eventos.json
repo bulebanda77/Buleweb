@@ -64,23 +64,6 @@
       "feita": true
     },
     {
-      "id": "tarefa-2026-12-03-cartel",
-      "tipo": "tarefa",
-      "titulo": "Confirmar o cartel do concerto do 20",
-      "data": "2026-12-03",
-      "hora": "",
-      "lugar": "",
-      "localidade": "",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "sen_proba"
-      },
-      "material": [],
-      "notas": "",
-      "feita": false
-    },
-    {
       "id": "ensaio-2026-12-05",
       "tipo": "ensaio",
       "titulo": "Ensaio xeral",
