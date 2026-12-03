@@ -150,66 +150,6 @@
       "feita": false
     },
     {
-      "id": "concerto-2027-01-17-karma",
-      "tipo": "concerto",
-      "titulo": "Concerto na Sala Karma",
-      "data": "2027-01-17",
-      "hora": "21:00",
-      "lugar": "Sala Karma",
-      "localidade": "Pontevedra",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "por_confirmar"
-      },
-      "material": [
-        {
-          "tipo": "material",
-          "nome": "guitarras",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "baixo",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "ampli de baixo",
-          "estado": "por_confirmar",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "ampli",
-          "estado": "por_confirmar",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "batería",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "aloxamento",
-          "nome": "Aloxamento",
-          "estado": "por_confirmar",
-          "nota": "Mirar pensión preto da sala",
-          "detalle": ""
-        }
-      ],
-      "notas": "Compartimos cartel con Fábrica de Conservas.",
-      "feita": false
-    },
-    {
       "id": "radio-2027-01-24-cuac",
       "tipo": "radio",
       "titulo": "Entrevista en CUAC FM",
