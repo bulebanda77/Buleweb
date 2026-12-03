@@ -150,23 +150,6 @@
       "feita": false
     },
     {
-      "id": "entrevista-2027-02-06",
-      "tipo": "entrevista",
-      "titulo": "Reportaxe para a revista A Movida",
-      "data": "2027-02-06",
-      "hora": "12:00",
-      "lugar": "Café Central",
-      "localidade": "Santiago de Compostela",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "sen_proba"
-      },
-      "material": [],
-      "notas": "Preparar tres fotos en alta e a bio curta.",
-      "feita": false
-    },
-    {
       "id": "concerto-2027-02-14-vilagarcia",
       "tipo": "concerto",
       "titulo": "Concerto no Auditorio de Vilagarcía",
