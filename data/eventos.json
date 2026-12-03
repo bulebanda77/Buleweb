@@ -45,5 +45,24 @@
       "detalle": ""
     }
   ],
-  "eventos": []
+  "eventos": [
+    {
+      "id": "1708c095-e928-45e3-9e1b-f1796baa5418",
+      "tipo": "gravacion",
+      "titulo": "Gravación disco novo",
+      "data": "2026-12-03",
+      "hora": "",
+      "lugar": "",
+      "localidade": "",
+      "maps": "",
+      "proba": {
+        "hora": "",
+        "estado": "sen_proba"
+      },
+      "material": [],
+      "notas": "",
+      "feita": false,
+      "relacionado": ""
+    }
+  ]
 }
