@@ -47,6 +47,67 @@
   ],
   "eventos": [
     {
+      "id": "becaef22-0583-4618-9ec7-4dd33a9e732e",
+      "tipo": "concerto",
+      "titulo": "ssss",
+      "data": "2026-12-05",
+      "hora": "22:02",
+      "lugar": "",
+      "localidade": "",
+      "maps": "",
+      "proba": {
+        "hora": "",
+        "estado": "por_confirmar"
+      },
+      "material": [
+        {
+          "tipo": "material",
+          "nome": "guitarras",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "baixo",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli de baixo",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "batería",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "aloxamento",
+          "nome": "Aloxamento",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        }
+      ],
+      "notas": "",
+      "feita": false,
+      "relacionado": ""
+    },
+    {
       "id": "a82a293b-2eb5-4784-a326-b1bfd47d66eb",
       "tipo": "concerto",
       "titulo": "sss",
