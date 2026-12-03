@@ -150,59 +150,6 @@
       "feita": false
     },
     {
-      "id": "gravacion-2027-01-09-punteiro",
-      "tipo": "gravacion",
-      "titulo": "Gravación da maqueta",
-      "data": "2027-01-09",
-      "hora": "10:00",
-      "lugar": "Estudio Punteiro",
-      "localidade": "Vigo",
-      "maps": "",
-      "proba": {
-        "hora": "",
-        "estado": "sen_proba"
-      },
-      "material": [
-        {
-          "tipo": "material",
-          "nome": "batería",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "baixo",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "guitarras",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "pedais",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        },
-        {
-          "tipo": "material",
-          "nome": "cables e regletas",
-          "estado": "confirmado",
-          "nota": "",
-          "detalle": ""
-        }
-      ],
-      "notas": "Dous días de gravación. Levar cordas e baquetas de reposto.",
-      "feita": false
-    },
-    {
       "id": "concerto-2027-01-17-karma",
       "tipo": "concerto",
       "titulo": "Concerto na Sala Karma",
