@@ -1,7 +1,7 @@
 // Stock público de mercadoría e edición protexida co contrasinal do grupo.
 
 import * as D from './datos.js';
-import { conContrasinal, comprobarClave, gardarCamisolas } from './api.js';
+import { amosarAviso, conContrasinal, comprobarClave, gardarCamisolas } from './api.js';
 
 let datos = null;
 let claveEdicion = null;
@@ -317,6 +317,10 @@ async function gardarStock(contedor, evento) {
     claveEdicion = null;
     mensaxe = 'Mercadoría gardada.';
     pintar(contedor);
+    await amosarAviso({
+      titulo: 'Mercadoría gardada',
+      texto: 'O stock actualizouse correctamente.'
+    });
   } catch (erro) {
     estado.textContent = `Non se puido gardar: ${erro.message}`;
     estado.classList.add('erro');

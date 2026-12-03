@@ -1,7 +1,7 @@
 // Panel de edición de BULE: eventos.
 
 import * as D from './datos.js';
-import { conContrasinal, substituirEventos } from './api.js';
+import { amosarAviso, conContrasinal, substituirEventos } from './api.js';
 import { cargarCamisolas, TIPOS_MERCH, totalDeseño } from './merch.js';
 
 const $ = (selector) => document.querySelector(selector);
@@ -227,6 +227,7 @@ async function enviarEvento(evento) {
   if (enviando) return;
   const form = $('#form-evento');
   const tipo = $('#f-tipo').value;
+  const editando = Boolean(editandoId);
 
   const id = editandoId || (crypto.randomUUID ? crypto.randomUUID() : `ev-${Date.now()}`);
   const anterior = editandoId ? datos.eventos.find((item) => item.id === editandoId) : null;
@@ -299,6 +300,12 @@ async function enviarEvento(evento) {
     if (!gardado) return;
     pecharFormulario();
     renderEventos();
+    await amosarAviso({
+      titulo: editando ? 'Cambios gardados' : 'Evento engadido',
+      texto: editando
+        ? `«${novo.titulo}» actualizouse correctamente.`
+        : `«${novo.titulo}» engadiuse á axenda.`
+    });
   } catch (erro) {
     estadoEventos(erro.message, true);
   } finally {
@@ -319,6 +326,10 @@ async function borrarEvento(id) {
     const gardado = await gardarEventos(novos);
     if (!gardado) return;
     renderEventos();
+    await amosarAviso({
+      titulo: 'Evento borrado',
+      texto: `«${evento.titulo}» borrouse da axenda.`
+    });
   } catch (erro) {
     estadoEventos(erro.message, true);
   }

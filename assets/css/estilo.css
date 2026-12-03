@@ -1006,6 +1006,25 @@ main {
   flex: 1;
 }
 
+.aviso-caixa {
+  text-align: center;
+}
+
+.aviso-ok {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  border: 1px solid rgba(126, 231, 135, 0.35);
+  background: rgba(126, 231, 135, 0.14);
+  color: #7ee787;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
 .folla-xestion {
   margin-top: 10px;
   padding-top: 12px;

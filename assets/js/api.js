@@ -81,6 +81,55 @@ export function pedirContrasinal(opcions = {}) {
   });
 }
 
+let avisoActivo = null;
+
+/**
+ * Amosa unha ventá de confirmación co mesmo aspecto que a do contrasinal.
+ * Devolve unha promesa que se resolve cando o usuario a pecha.
+ */
+export function amosarAviso({ titulo, texto = '', boton = 'Aceptar' } = {}) {
+  if (avisoActivo) return avisoActivo;
+
+  avisoActivo = new Promise((resolver) => {
+    const fondo = document.createElement('div');
+    fondo.className = 'clave-fondo';
+    fondo.innerHTML = `
+      <div class="clave-caixa aviso-caixa" role="alertdialog" aria-modal="true" aria-labelledby="aviso-titulo">
+        <p class="aviso-ok" aria-hidden="true">✓</p>
+        <h2 id="aviso-titulo">${escapar(titulo || 'Feito')}</h2>
+        ${texto ? `<p class="clave-texto">${escapar(texto)}</p>` : ''}
+        <div class="clave-accions">
+          <button class="boton boton-principal" type="button" data-pechar>${escapar(boton)}</button>
+        </div>
+      </div>`;
+
+    const pechar = () => {
+      avisoActivo = null;
+      document.removeEventListener('keydown', tecla);
+      fondo.remove();
+      resolver();
+    };
+
+    const tecla = (evento) => {
+      if (evento.key === 'Escape') pechar();
+    };
+
+    fondo.querySelector('[data-pechar]').addEventListener('click', pechar);
+    fondo.addEventListener('click', (evento) => {
+      if (evento.target === fondo) pechar();
+    });
+    document.addEventListener('keydown', tecla);
+
+    document.body.appendChild(fondo);
+    requestAnimationFrame(() => {
+      fondo.classList.add('aberto');
+      fondo.querySelector('[data-pechar]').focus({ preventScroll: true });
+    });
+  });
+
+  return avisoActivo;
+}
+
 let accionEnCurso = false;
 
 /**

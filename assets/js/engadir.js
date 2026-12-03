@@ -1,7 +1,7 @@
 // Alta e edición rápida de eventos desde a web pública.
 
 import * as D from './datos.js';
-import { conContrasinal, crearEvento, editarEvento } from './api.js';
+import { amosarAviso, conContrasinal, crearEvento, editarEvento } from './api.js';
 
 let enviando = false;
 
@@ -241,6 +241,12 @@ async function enviar(contedor, evento, opcions) {
       boton.disabled = false;
       return;
     }
+    await amosarAviso({
+      titulo: editando ? 'Cambios gardados' : 'Evento engadido',
+      texto: editando
+        ? `«${novo.titulo}» actualizouse correctamente.`
+        : `«${novo.titulo}» engadiuse á axenda.`
+    });
     opcions.aoGardar(novo, editando, resultado.datos);
   } catch (erro) {
     estado.textContent = `Non se puido gardar: ${erro.message}`;

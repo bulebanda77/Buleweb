@@ -1,7 +1,7 @@
 // Aplicación pública de BULE: portada, calendario, pendentes, alta e mercadoría.
 
 import * as D from './datos.js';
-import { conContrasinal, borrarEvento as borrarEventoApi, editarEvento } from './api.js';
+import { amosarAviso, conContrasinal, borrarEvento as borrarEventoApi, editarEvento } from './api.js';
 import { renderCamisolas, bloquearCamisolas } from './merch.js';
 import { renderEngadir } from './engadir.js';
 
@@ -527,6 +527,10 @@ async function cambiarEstadoTarefa(id, feito) {
     render();
     const actual = buscarEvento(id);
     if (actual) follaEvento(actual);
+    await amosarAviso({
+      titulo: feito ? 'Tarefa feita' : 'Tarefa reaberta',
+      texto: `«${evento.titulo}» actualizouse correctamente.`
+    });
     aviso(feito ? 'Tarefa marcada como feita.' : 'Tarefa reaberta.');
   } catch (erro) {
     aviso(`Non se puido cambiar o estado: ${erro.message}`, true);
@@ -550,9 +554,13 @@ async function borrarEvento(id) {
     estado.datos.actualizado = D.hoxeISO();
     topoNota.textContent = `actualizado ${D.fmtDataCurta(estado.datos.actualizado)}`;
     pecharFolla();
-    aviso('Evento borrado. GitHub Pages actualizarase nun minuto.');
     if (vistaActual() === 'inicio') render();
     else location.hash = '#/inicio';
+    await amosarAviso({
+      titulo: 'Evento borrado',
+      texto: `«${evento.titulo}» borrouse da axenda.`
+    });
+    aviso('Evento borrado. GitHub Pages actualizarase nun minuto.');
   } catch (erro) {
     aviso(`Non se puido borrar: ${erro.message}`, true);
   }
