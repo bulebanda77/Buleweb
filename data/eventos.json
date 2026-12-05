@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-05",
   "plantillaMaterial": [
     {
       "tipo": "material",
@@ -78,6 +78,67 @@
         "estado": "sen_proba"
       },
       "material": [],
+      "notas": "",
+      "feita": false,
+      "relacionado": ""
+    },
+    {
+      "id": "8cb0f900-01c5-4e2c-8f68-a97162f8f74e",
+      "tipo": "concerto",
+      "titulo": "Festival Ordes",
+      "data": "2027-05-28",
+      "hora": "",
+      "lugar": "Ordes",
+      "localidade": "Ordes",
+      "maps": "",
+      "proba": {
+        "hora": "",
+        "estado": "por_confirmar"
+      },
+      "material": [
+        {
+          "tipo": "material",
+          "nome": "guitarras",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "baixo",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli de baixo",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "batería",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "aloxamento",
+          "nome": "Aloxamento",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        }
+      ],
       "notas": "",
       "feita": false,
       "relacionado": ""
