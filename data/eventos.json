@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-08",
   "plantillaMaterial": [
     {
       "tipo": "material",
@@ -67,7 +67,7 @@
     {
       "id": "8cb0f900-01c5-4e2c-8f68-a97162f8f74e",
       "tipo": "concerto",
-      "titulo": "Festival Ordes",
+      "titulo": "Revoltosa Festival",
       "data": "2027-05-28",
       "hora": "",
       "lugar": "Ordes",
