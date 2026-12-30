@@ -77,7 +77,7 @@
         {
           "tipo": "material",
           "nome": "ampli de baixo",
-          "estado": "por_confirmar",
+          "estado": "confirmado",
           "nota": "",
           "detalle": ""
         },
