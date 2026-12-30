@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-30",
   "plantillaMaterial": [
     {
       "tipo": "material",
@@ -46,6 +46,67 @@
     }
   ],
   "eventos": [
+    {
+      "id": "367cbd7a-325f-4dc2-b365-4d144e9c50f8",
+      "tipo": "concerto",
+      "titulo": "Taberna do Pazo Con PUnkonkeixo",
+      "data": "2026-12-30",
+      "hora": "21:00",
+      "lugar": "Pazo feiras Lugo",
+      "localidade": "Lugo",
+      "maps": "",
+      "proba": {
+        "hora": "",
+        "estado": "por_confirmar"
+      },
+      "material": [
+        {
+          "tipo": "material",
+          "nome": "guitarras",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "baixo",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli de baixo",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "ampli",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "material",
+          "nome": "batería",
+          "estado": "confirmado",
+          "nota": "",
+          "detalle": ""
+        },
+        {
+          "tipo": "aloxamento",
+          "nome": "Aloxamento",
+          "estado": "por_confirmar",
+          "nota": "",
+          "detalle": ""
+        }
+      ],
+      "notas": "Dan cea e bebida e teñen equipo de son",
+      "feita": false,
+      "relacionado": ""
+    },
     {
       "id": "1708c095-e928-45e3-9e1b-f1796baa5418",
       "tipo": "gravacion",
